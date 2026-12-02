@@ -1,0 +1,539 @@
+{
+ "fps": 24,
+ "clips": {
+  "body_idle": {
+   "frames": 72,
+   "loop": true
+  },
+  "body_idle_breathe_big": {
+   "frames": 96,
+   "loop": true
+  },
+  "body_idle_look_around": {
+   "frames": 144,
+   "loop": true
+  },
+  "body_idle_yawn": {
+   "frames": 84,
+   "loop": false
+  },
+  "body_idle_impatient": {
+   "frames": 48,
+   "loop": true
+  },
+  "body_sit_floor": {
+   "frames": 96,
+   "loop": true
+  },
+  "body_sit_down": {
+   "frames": 36,
+   "loop": false
+  },
+  "body_walk": {
+   "frames": 24,
+   "loop": true
+  },
+  "body_walk_back": {
+   "frames": 24,
+   "loop": true
+  },
+  "body_run": {
+   "frames": 16,
+   "loop": true
+  },
+  "body_strafe_left": {
+   "frames": 24,
+   "loop": true
+  },
+  "body_strafe_right": {
+   "frames": 24,
+   "loop": true
+  },
+  "body_turn_left": {
+   "frames": 24,
+   "loop": true
+  },
+  "body_turn_right": {
+   "frames": 24,
+   "loop": true
+  },
+  "body_talk": {
+   "frames": 96,
+   "loop": true
+  },
+  "body_explain": {
+   "frames": 96,
+   "loop": true
+  },
+  "body_point": {
+   "frames": 48,
+   "loop": false
+  },
+  "body_laugh": {
+   "frames": 48,
+   "loop": true
+  },
+  "body_jump": {
+   "frames": 42,
+   "loop": false
+  },
+  "body_backflip": {
+   "frames": 46,
+   "loop": false
+  },
+  "body_count_123": {
+   "frames": 96,
+   "loop": false
+  },
+  "body_angry": {
+   "frames": 48,
+   "loop": true
+  },
+  "body_surprised": {
+   "frames": 40,
+   "loop": false
+  },
+  "body_shocked": {
+   "frames": 40,
+   "loop": false
+  },
+  "body_scared": {
+   "frames": 32,
+   "loop": true
+  },
+  "body_confused": {
+   "frames": 72,
+   "loop": true
+  },
+  "body_shrug": {
+   "frames": 36,
+   "loop": false
+  },
+  "body_encourage": {
+   "frames": 48,
+   "loop": true
+  },
+  "body_cheer": {
+   "frames": 32,
+   "loop": true
+  },
+  "body_tease": {
+   "frames": 48,
+   "loop": true
+  },
+  "body_sad": {
+   "frames": 96,
+   "loop": true
+  },
+  "body_cry": {
+   "frames": 48,
+   "loop": true
+  },
+  "body_thumbs_up": {
+   "frames": 48,
+   "loop": false
+  },
+  "body_thumbs_down": {
+   "frames": 48,
+   "loop": false
+  },
+  "body_salute": {
+   "frames": 48,
+   "loop": false
+  },
+  "body_namaste": {
+   "frames": 60,
+   "loop": false
+  },
+  "body_bow": {
+   "frames": 40,
+   "loop": false
+  },
+  "body_wave": {
+   "frames": 48,
+   "loop": true
+  },
+  "body_nod_yes": {
+   "frames": 36,
+   "loop": false
+  },
+  "body_shake_no": {
+   "frames": 36,
+   "loop": false
+  },
+  "body_think": {
+   "frames": 96,
+   "loop": true
+  },
+  "body_clap": {
+   "frames": 24,
+   "loop": true
+  },
+  "body_dance_bounce": {
+   "frames": 48,
+   "loop": true
+  },
+  "body_dance_disco": {
+   "frames": 64,
+   "loop": true
+  },
+  "body_dance_wave": {
+   "frames": 32,
+   "loop": true
+  },
+  "body_victory": {
+   "frames": 48,
+   "loop": false
+  },
+  "body_lie_side": {
+   "frames": 96,
+   "loop": true
+  },
+  "body_lie_back": {
+   "frames": 120,
+   "loop": true
+  },
+  "face_neutral": {
+   "frames": 120,
+   "loop": true
+  },
+  "face_happy": {
+   "frames": 96,
+   "loop": true
+  },
+  "face_very_happy": {
+   "frames": 72,
+   "loop": true
+  },
+  "face_excited": {
+   "frames": 72,
+   "loop": true
+  },
+  "face_laugh": {
+   "frames": 48,
+   "loop": true
+  },
+  "face_sad": {
+   "frames": 96,
+   "loop": true
+  },
+  "face_cry": {
+   "frames": 48,
+   "loop": true
+  },
+  "face_angry": {
+   "frames": 48,
+   "loop": true
+  },
+  "face_furious": {
+   "frames": 24,
+   "loop": true
+  },
+  "face_surprised": {
+   "frames": 40,
+   "loop": true
+  },
+  "face_shocked": {
+   "frames": 40,
+   "loop": true
+  },
+  "face_scared": {
+   "frames": 32,
+   "loop": true
+  },
+  "face_confused": {
+   "frames": 72,
+   "loop": true
+  },
+  "face_thinking": {
+   "frames": 96,
+   "loop": true
+  },
+  "face_tease": {
+   "frames": 48,
+   "loop": true
+  },
+  "face_pout": {
+   "frames": 72,
+   "loop": true
+  },
+  "face_love": {
+   "frames": 72,
+   "loop": true
+  },
+  "face_smug": {
+   "frames": 72,
+   "loop": true
+  },
+  "face_sleepy": {
+   "frames": 96,
+   "loop": true
+  },
+  "face_yawn": {
+   "frames": 84,
+   "loop": false
+  },
+  "face_dizzy": {
+   "frames": 48,
+   "loop": true
+  },
+  "face_embarrassed": {
+   "frames": 72,
+   "loop": true
+  },
+  "face_determined": {
+   "frames": 72,
+   "loop": true
+  },
+  "face_disgusted": {
+   "frames": 48,
+   "loop": true
+  },
+  "face_wink": {
+   "frames": 36,
+   "loop": false
+  },
+  "face_look_around": {
+   "frames": 144,
+   "loop": true
+  },
+  "face_wince": {
+   "frames": 24,
+   "loop": true
+  },
+  "face_asleep": {
+   "frames": 120,
+   "loop": true
+  },
+  "face_talk": {
+   "frames": 96,
+   "loop": true
+  },
+  "face_talk_happy": {
+   "frames": 96,
+   "loop": true
+  },
+  "face_talk_excited": {
+   "frames": 96,
+   "loop": true
+  },
+  "face_talk_sad": {
+   "frames": 96,
+   "loop": true
+  },
+  "face_talk_angry": {
+   "frames": 96,
+   "loop": true
+  },
+  "face_count": {
+   "frames": 96,
+   "loop": true
+  },
+  "flames_idle": {
+   "frames": 96,
+   "loop": true
+  },
+  "flames_active": {
+   "frames": 48,
+   "loop": true
+  },
+  "flames_intense": {
+   "frames": 24,
+   "loop": true
+  }
+ },
+ "pairs": {
+  "idle": {
+   "face": "face_neutral",
+   "flames": "flames_idle"
+  },
+  "idle_breathe_big": {
+   "face": "face_neutral",
+   "flames": "flames_idle"
+  },
+  "idle_look_around": {
+   "face": "face_look_around",
+   "flames": "flames_idle"
+  },
+  "idle_yawn": {
+   "face": "face_yawn",
+   "flames": "flames_idle"
+  },
+  "idle_impatient": {
+   "face": "face_pout",
+   "flames": "flames_idle"
+  },
+  "sit_floor": {
+   "face": "face_neutral",
+   "flames": "flames_idle"
+  },
+  "sit_down": {
+   "face": "face_neutral",
+   "flames": "flames_idle"
+  },
+  "walk": {
+   "face": "face_happy",
+   "flames": "flames_active"
+  },
+  "walk_back": {
+   "face": "face_neutral",
+   "flames": "flames_active"
+  },
+  "run": {
+   "face": "face_determined",
+   "flames": "flames_intense"
+  },
+  "strafe_left": {
+   "face": "face_neutral",
+   "flames": "flames_active"
+  },
+  "strafe_right": {
+   "face": "face_neutral",
+   "flames": "flames_active"
+  },
+  "turn_left": {
+   "face": "face_neutral",
+   "flames": "flames_idle"
+  },
+  "turn_right": {
+   "face": "face_neutral",
+   "flames": "flames_idle"
+  },
+  "talk": {
+   "face": "face_talk",
+   "flames": "flames_idle"
+  },
+  "explain": {
+   "face": "face_talk_happy",
+   "flames": "flames_idle"
+  },
+  "point": {
+   "face": "face_wink",
+   "flames": "flames_idle"
+  },
+  "laugh": {
+   "face": "face_laugh",
+   "flames": "flames_active"
+  },
+  "jump": {
+   "face": "face_excited",
+   "flames": "flames_intense"
+  },
+  "backflip": {
+   "face": "face_excited",
+   "flames": "flames_intense"
+  },
+  "count_123": {
+   "face": "face_count",
+   "flames": "flames_idle"
+  },
+  "angry": {
+   "face": "face_angry",
+   "flames": "flames_intense"
+  },
+  "surprised": {
+   "face": "face_surprised",
+   "flames": "flames_active"
+  },
+  "shocked": {
+   "face": "face_shocked",
+   "flames": "flames_intense"
+  },
+  "scared": {
+   "face": "face_scared",
+   "flames": "flames_active"
+  },
+  "confused": {
+   "face": "face_confused",
+   "flames": "flames_idle"
+  },
+  "shrug": {
+   "face": "face_confused",
+   "flames": "flames_idle"
+  },
+  "encourage": {
+   "face": "face_talk_excited",
+   "flames": "flames_active"
+  },
+  "cheer": {
+   "face": "face_very_happy",
+   "flames": "flames_intense"
+  },
+  "tease": {
+   "face": "face_tease",
+   "flames": "flames_active"
+  },
+  "sad": {
+   "face": "face_sad",
+   "flames": "flames_idle"
+  },
+  "cry": {
+   "face": "face_cry",
+   "flames": "flames_idle"
+  },
+  "thumbs_up": {
+   "face": "face_happy",
+   "flames": "flames_idle"
+  },
+  "thumbs_down": {
+   "face": "face_pout",
+   "flames": "flames_idle"
+  },
+  "salute": {
+   "face": "face_determined",
+   "flames": "flames_idle"
+  },
+  "namaste": {
+   "face": "face_happy",
+   "flames": "flames_idle"
+  },
+  "bow": {
+   "face": "face_neutral",
+   "flames": "flames_idle"
+  },
+  "wave": {
+   "face": "face_happy",
+   "flames": "flames_idle"
+  },
+  "nod_yes": {
+   "face": "face_happy",
+   "flames": "flames_idle"
+  },
+  "shake_no": {
+   "face": "face_pout",
+   "flames": "flames_idle"
+  },
+  "think": {
+   "face": "face_thinking",
+   "flames": "flames_idle"
+  },
+  "clap": {
+   "face": "face_very_happy",
+   "flames": "flames_active"
+  },
+  "dance_bounce": {
+   "face": "face_very_happy",
+   "flames": "flames_intense"
+  },
+  "dance_disco": {
+   "face": "face_smug",
+   "flames": "flames_intense"
+  },
+  "dance_wave": {
+   "face": "face_happy",
+   "flames": "flames_active"
+  },
+  "victory": {
+   "face": "face_very_happy",
+   "flames": "flames_intense"
+  },
+  "lie_side": {
+   "face": "face_smug",
+   "flames": "flames_idle"
+  },
+  "lie_back": {
+   "face": "face_asleep",
+   "flames": "flames_idle"
+  }
+ }
+}

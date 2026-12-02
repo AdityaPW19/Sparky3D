@@ -1,0 +1,198 @@
+{
+  "_doc": "Sparky face atlas layout. All rects in atlas pixels, origin top-left. FaceUV units are centimetres on the head (u = right of character's centre, v = up from the eye line). Mirrored layers use the same art for both sides (R side flips u).",
+  "atlasSize": 2048,
+  "pxPerCmNote": "eye 21.3 px/cm, iris 32 px/cm, brow 25.6 px/cm, mouth 18.3 px/cm",
+  "layers": {
+    "eyeWhite": {
+      "x": 0,
+      "y": 0,
+      "cols": 4,
+      "rows": 4,
+      "cw": 256,
+      "ch": 256,
+      "sizeCm": [
+        14,
+        14
+      ],
+      "centerCm": [
+        8.62,
+        0.35
+      ],
+      "mirror": true
+    },
+    "eyeLine": {
+      "x": 1024,
+      "y": 0,
+      "cols": 4,
+      "rows": 4,
+      "cw": 256,
+      "ch": 256,
+      "sizeCm": [
+        14,
+        14
+      ],
+      "centerCm": [
+        8.62,
+        0.35
+      ],
+      "mirror": true
+    },
+    "mouth": {
+      "x": 0,
+      "y": 1024,
+      "cols": 4,
+      "rows": 6,
+      "cw": 256,
+      "ch": 170,
+      "sizeCm": [
+        14,
+        9.3
+      ],
+      "centerCm": [
+        0.5,
+        -7.6
+      ],
+      "mirror": false
+    },
+    "iris": {
+      "x": 1024,
+      "y": 1024,
+      "cols": 4,
+      "rows": 1,
+      "cw": 256,
+      "ch": 256,
+      "sizeCm": [
+        9.4,
+        9.4
+      ],
+      "centerCm": [
+        6.859,
+        -0.428
+      ],
+      "mirror": false
+    },
+    "brow": {
+      "x": 1024,
+      "y": 1280,
+      "cols": 4,
+      "rows": 2,
+      "cw": 256,
+      "ch": 128,
+      "sizeCm": [
+        11,
+        5.5
+      ],
+      "centerCm": [
+        7.87,
+        7.45
+      ],
+      "mirror": true
+    },
+    "overlay": {
+      "x": 1024,
+      "y": 1792,
+      "cols": 4,
+      "rows": 1,
+      "cw": 256,
+      "ch": 256,
+      "sizeCm": [
+        16,
+        16
+      ],
+      "centerCm": [
+        8.62,
+        -1
+      ],
+      "mirror": true
+    },
+    "nose": {
+      "x": 1024,
+      "y": 1536,
+      "cols": 2,
+      "rows": 1,
+      "cw": 256,
+      "ch": 128,
+      "sizeCm": [
+        4.25,
+        2.2
+      ],
+      "centerCm": [
+        0,
+        -2.9
+      ],
+      "mirror": false
+    }
+  },
+  "states": {
+    "eye": [
+      "open",
+      "half",
+      "closed",
+      "happy",
+      "wide",
+      "angry",
+      "sad",
+      "sleepy",
+      "squint",
+      "dizzy",
+      "crying",
+      "tight",
+      "annoyed",
+      "smug",
+      "shocked",
+      "wince"
+    ],
+    "mouth": [
+      "smile",
+      "open_smile",
+      "laugh",
+      "grin",
+      "frown",
+      "wail",
+      "pout",
+      "smirk",
+      "surprised_o",
+      "scared",
+      "tongue",
+      "gritted",
+      "flat",
+      "kiss",
+      "v_mbp",
+      "v_a",
+      "v_e",
+      "v_i",
+      "v_o",
+      "v_u",
+      "v_fv",
+      "v_l",
+      "v_th",
+      "sad_open"
+    ],
+    "iris": [
+      "normal",
+      "heart",
+      "star",
+      "tiny"
+    ],
+    "brow": [
+      "neutral",
+      "raised",
+      "angry",
+      "sad",
+      "worried",
+      "determined",
+      "flat",
+      "skeptic"
+    ],
+    "overlay": [
+      "tears",
+      "blush",
+      "sweat",
+      "anger"
+    ],
+    "nose": [
+      "normal",
+      "scrunch"
+    ]
+  }
+}

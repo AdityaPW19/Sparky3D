@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="170" viewBox="0 0 256 170">
+<defs><clipPath id="c4"><path d="M48,70 Q66,58 84,70 T120,70 T156,70 T192,70 T214,68 L214,104 Q196,116 178,104 T142,104 T106,104 T70,104 T44,104 Z"/></clipPath></defs>
+  <path d="M48,70 Q66,58 84,70 T120,70 T156,70 T192,70 T214,68 L214,104 Q196,116 178,104 T142,104 T106,104 T70,104 T44,104 Z" fill="#6A2A0C"/><g clip-path="url(#c4)"><path d="M30,40 L226,40 L226,120 L30,120 Z" fill="#F6EDC8"/></g>
+  <path d="M48,70 Q66,58 84,70 T120,70 T156,70 T192,70 T214,68 L214,104 Q196,116 178,104 T142,104 T106,104 T70,104 T44,104 Z" fill="none" stroke="#3A1205" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M84,70 L84,104 M120,70 L120,104 M156,70 L156,104 M192,70 L192,104" stroke="#3A1205" stroke-width="3"/>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="128" viewBox="0 0 256 128">
+<defs><linearGradient id="n" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#FFA62E"/><stop offset="1" stop-color="#F57A10"/></linearGradient></defs>
+  <g transform="translate(128 64) scale(1 0.72) translate(-128 -64)">
+  <ellipse cx="128" cy="66" rx="112" ry="50" fill="url(#n)" stroke="#C94A06" stroke-width="10"/>
+  <ellipse cx="128" cy="56" rx="84" ry="26" fill="#FF9A1E" opacity="0.6"/>
+  <ellipse cx="124" cy="40" rx="44" ry="15" fill="#FFF2B8"/></g>
+</svg>
